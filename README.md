@@ -2,7 +2,7 @@
 
 > 第一人称 Web3 冒险游戏 Demo — 探索村庄、购买道具，链上水晶代币自动扣款结算。
 
-![Main Menu](screenshots/mainmenu_final.png)
+![Main Menu](mainmenu_final.png)
 
 ---
 
